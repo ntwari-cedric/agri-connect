@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketplace | Farmers Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/buyer.css">
+</head>
+<body data-role="buyer" class="app">
+<button id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+<aside><h2><i class="fa-solid fa-leaf"></i> Farmers Marketplace</h2><nav><button data-view="home"><i class="fa-solid fa-house"></i> Home</button><button data-view="browse"><i class="fa-solid fa-basket-shopping"></i> Browse Products</button><button data-view="farmers"><i class="fa-solid fa-users"></i> Find Farmers</button><button data-view="profile"><i class="fa-solid fa-user"></i> My Profile</button><button id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button></nav></aside>
+<main>
+<section id="home"><div class="hero"><h1>Fresh Agricultural Products Directly From Farmers</h1><p>Discover quality farm products, compare prices and connect directly with local farmers.</p>
+<form id="heroSearch"><input name="q" placeholder="Search maize, beans..." aria-label="Search"><button class="btn orange">Search</button></form><button class="btn" data-view="browse">Browse Products</button></div><div class="stats" id="stats"></div><div class="charts" id="charts"></div></section>
+<section id="browse"><h1>Browse products</h1><div class="filters card">
+<input id="q" placeholder="Search product name" aria-label="Search product name">
+<select id="type" aria-label="Type"><option value="">All types</option></select>
+<select id="location" aria-label="Location"><option value="">All locations</option></select>
+<input id="min" type="number" min="0" placeholder="Min price"><input id="max" type="number" min="0" placeholder="Max price">
+<select id="sort" aria-label="Sort"><option value="low">Lowest price</option><option value="high">Highest price</option><option value="stock">Highest stock</option></select></div>
+<div id="compare"></div><div class="grid" id="results"></div></section>
+<section id="farmers"><h1>Find farmers</h1><div class="grid" id="farmerList"></div></section>
+<section id="profile"><h1>My profile</h1><form id="profileForm" class="card form">
+<label>Full name<input name="fullName" required></label><label>Phone<input name="phone" required pattern="\+?[0-9 ]{10,15}"></label>
+<label>Email<input name="email" type="email" required></label><label>Location<input name="location" required></label>
+<label>Account role<input name="role" disabled></label><button class="btn">Save profile</button></form></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script><script src="js/auth.js"></script><script src="js/main.js"></script><script src="js/buyer.js"></script>
+</body>
+</html>

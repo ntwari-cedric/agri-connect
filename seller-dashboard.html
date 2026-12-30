@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seller dashboard | Farmers Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/seller.css">
+</head>
+<body data-role="seller" class="app">
+<button id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+<aside><h2><i class="fa-solid fa-leaf"></i> Farmers Marketplace</h2><nav><button data-view="dashboard"><i class="fa-solid fa-chart-line"></i> Dashboard</button><button data-view="products"><i class="fa-solid fa-box"></i> My Products</button><button data-view="add"><i class="fa-solid fa-plus"></i> Add Product</button><button data-view="profile"><i class="fa-solid fa-user"></i> My Profile</button><button id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button></nav></aside>
+<main>
+<section id="dashboard"><h1>Dashboard</h1><div class="stats" id="stats"></div><div class="charts" id="charts"></div><div class="panels"><div class="card scroll" id="table"></div><div class="card" id="activity"></div></div></section>
+<section id="products"><h1>My products</h1><div class="grid" id="mine"></div></section>
+<section id="add"><h1 id="formTitle">Add product</h1><form id="productForm" class="card form">
+<label>Product name<select name="product" required></select></label><label>Type<select name="type" required></select></label>
+<label>Quantity<input name="quantity" type="number" step="any" required></label><label>Unit<select name="unit"></select></label>
+<label>Price per unit (RWF)<input name="price" type="number" required></label><label>Description (optional)<textarea name="description"></textarea></label>
+<label>Image (optional)<input name="image" type="file" accept="image/*"></label><button class="btn">Save product</button></form></section>
+<section id="profile"><h1>My profile</h1><form id="profileForm" class="card form">
+<label>Full name<input name="fullName" required></label><label>Phone<input name="phone" required pattern="\+?[0-9 ]{10,15}"></label>
+<label>Email<input name="email" type="email" required></label><label>Location<input name="location" required></label>
+<label>Account role<input name="role" disabled></label><button class="btn">Save profile</button></form></section>
+</main><dialog id="modal"></dialog>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script><script src="js/auth.js"></script><script src="js/main.js"></script><script src="js/seller.js"></script>
+</body>
+</html>

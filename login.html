@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Farmers Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body data-role="" class="login">
+<main class="card box">
+<h1><i class="fa-solid fa-leaf"></i> Farmers Marketplace</h1><p>Connecting Farmers to Buyers</p>
+<form id="loginForm" class="form">
+<label>Username<input name="username" required autocomplete="username"></label>
+<label>Password<span class="pass"><input name="password" type="password" required><button type="button" id="eye" aria-label="Show or hide password"><i class="fa-solid fa-eye"></i></button></span></label>
+<p id="msg" role="alert"></p><button class="btn">Login</button></form>
+<div class="demos"><div>Seller demo<br>Username: <b>seller</b><br>Password: <b>Seller</b></div><div>Buyer demo<br>Username: <b>buyer</b><br>Password: <b>Buyer</b></div></div></main>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script><script src="js/auth.js"></script><script src="js/main.js"></script>
+</body>
+</html>
